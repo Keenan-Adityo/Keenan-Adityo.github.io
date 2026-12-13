@@ -1,667 +1,222 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Sad Keenanda Adityo — Software Engineer (iOS · Flutter)</title>
-<meta name="description" content="Software engineer specialising in native iOS (Swift) and cross-platform (Flutter) development. Builder of accessible, well-architected products. Currently exploring backend engineering and AI-assisted workflows." />
-<meta name="author" content="Sad Keenanda Adityo" />
-<meta name="theme-color" content="#08080a" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Sad Keenanda Adityo — Software Engineer" />
-<meta property="og:description" content="Native iOS, cross-platform Flutter, and a soft spot for backend engineering. Accessible, well-architected products." />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..700;1,300..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/styles.css" />
-<noscript><style>
-  .loader { display: none !important; }
-  body.is-loading { overflow: auto !important; height: auto !important; }
-  .hero__title .line__i { transform: none !important; }
-  .hero__eyebrow, .hero__role, .hero__lede, .hero__cta, .hero__meta, .hero__visual, .scroll-cue,
-  [data-reveal], [data-reveal-words] .word { opacity: 1 !important; transform: none !important; }
-</style></noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keenan Adityo — Software Engineer · iOS &amp; Flutter</title>
+  <meta name="description" content="Sad Keenanda Adityo, a software engineer in Purwokerto, Indonesia. Explore my work in accessible iOS and Flutter apps, including Dompet Netra and my time at Traveloka.">
+  <meta name="author" content="Sad Keenanda Adityo">
+  <meta name="theme-color" content="#f9f8f3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Keenan Adityo — Software Engineer">
+  <meta property="og:description" content="I build accessible mobile apps with Swift and Flutter in Purwokerto, Indonesia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
 </head>
-<body class="is-loading">
+<body id="top">
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 7.8 6a2 2 0 0 0 2.4 0L21 6"/></symbol>
+    <symbol id="mountain" viewBox="0 0 30 24"><path d="M1 20 9 7l3 5 5-9 12 17Zm7 0 4-8m2-3 3 3 3-3"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.5 11.5 0 0 0 8.37 23.1c.57.11.78-.25.78-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.15c0 .31.2.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.5h17.2c1 0 1.9.8 1.9 1.9v17.2c0 1-.9 1.9-1.9 1.9H3.4a1.9 1.9 0 0 1-1.9-1.9V3.4c0-1.1.9-1.9 1.9-1.9ZM5 9.5h3V19H5zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Zm3.65 4.8h2.86v1.3h.04a3.2 3.2 0 0 1 2.85-1.56c3.05 0 3.61 2.01 3.61 4.61V19h-2.98v-4.56c0-1.09-.02-2.49-1.52-2.49-1.52 0-1.77 1.18-1.77 2.41V19h-3.09z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
 
-<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v13M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v10m0 0 4-4m-4 4-4-4M5 18h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-6A3.5 3.5 0 0 0 3 6.5v6A2.5 2.5 0 0 0 5.5 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
-  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></symbol>
-  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76v5.69h-4v-5.05c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.3-2.02 2.66v5.14h-4v-11Z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.7l1.5 4.1-2 1.5a11.4 11.4 0 0 0 5.1 5.1l1.5-2 4.1 1.5v2.7a2.2 2.2 0 0 1-2.4 2.2A16.6 16.6 0 0 1 4.4 5.9 2.2 2.2 0 0 1 6.6 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
-  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.9 2.6 6.9 7.5 7.5-4.9.6-6.9 2.6-7.5 7.5-.6-4.9-2.6-6.9-7.5-7.5 4.9-.6 6.9-2.6 7.5-7.5Z" fill="currentColor"/></symbol>
-</svg>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- Grain + glow overlays -->
-<div class="grain" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
-
-<!-- Preloader -->
-<div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
-  <div class="loader__inner">
-    <div class="loader__word" aria-hidden="true">
-      <span>K</span><span>E</span><span>E</span><span>N</span><span>A</span><span>N</span>
-    </div>
-    <div class="loader__bar"><span id="loaderBar"></span></div>
-    <div class="loader__meta"><span>Portfolio 2026</span><span id="loaderPct">00</span></div>
-  </div>
-</div>
-
-<!-- Scroll progress -->
-<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
-
-<header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Sad Keenanda Adityo — back to top">
-    <span class="brand__mark">KA</span>
-    <span class="brand__text">Keenan<em>Adityo</em></span>
-  </a>
-
-  <nav class="nav__links" aria-label="Primary">
-    <a href="#profile" data-nav="profile"><span>01</span>Profile</a>
-    <a href="#experience" data-nav="experience"><span>02</span>Experience</a>
-    <a href="#work" data-nav="work"><span>03</span>Work</a>
-    <a href="#toolkit" data-nav="toolkit"><span>04</span>Toolkit</a>
-  </nav>
-
-  <div class="nav__actions">
-    <a class="btn btn--ghost btn--sm" href="assets/Keenan-Adityo-CV.pdf" download>
-      <svg class="ico"><use href="#i-download"/></svg><span>Résumé</span>
-    </a>
-    <a class="btn btn--solid btn--sm" href="#contact">Let's talk<svg class="ico"><use href="#i-arrow"/></svg></a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- Mobile menu -->
-<div class="menu" id="menu" aria-hidden="true">
-  <div class="menu__bg"></div>
-  <nav class="menu__nav" aria-label="Mobile">
-    <a href="#profile"><span>01</span>Profile</a>
-    <a href="#experience"><span>02</span>Experience</a>
-    <a href="#work"><span>03</span>Work</a>
-    <a href="#toolkit"><span>04</span>Toolkit</a>
-    <a href="#education"><span>05</span>Education</a>
-    <a href="#contact"><span>06</span>Contact</a>
-  </nav>
-  <div class="menu__foot">
-    <a href="mailto:keenanadityo167@gmail.com">keenanadityo167@gmail.com</a>
-    <div class="menu__socials">
-      <a href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/keenanadityo/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-</div>
-
-<main id="main">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="hero__bg" aria-hidden="true">
-      <div class="aurora aurora--1"></div>
-      <div class="aurora aurora--2"></div>
-      <div class="aurora aurora--3"></div>
-      <div class="hero__grid"></div>
-      <div class="hero__spot" id="heroSpot"></div>
-    </div>
-
-    <div class="hero__inner">
-      <div class="hero__copy">
-        <p class="eyebrow hero__eyebrow">
-          <span class="pulse"><i></i></span>
-          Open to opportunities
-          <span class="eyebrow__sep">/</span>
-          <span class="eyebrow__loc"><svg class="ico"><use href="#i-pin"/></svg>Purwokerto, ID</span>
-        </p>
-
-        <h1 class="hero__title">
-          <span class="line"><span class="line__i">Sad Keenanda</span></span>
-          <span class="line line--serif"><span class="line__i"><em>Adityo</em><i class="hero__dot">.</i></span></span>
-        </h1>
-
-        <div class="hero__role">
-          <span class="hero__role-main">Software Engineer</span>
-          <span class="hero__role-sep"></span>
-          <span class="hero__role-sub">iOS · Flutter · Backend</span>
-        </div>
-
-        <p class="hero__lede">
-          I design and ship interfaces that feel effortless — native iOS in Swift,
-          cross-platform in Flutter, and increasingly the systems behind them.
-          Accessibility and architecture are not afterthoughts here.
-        </p>
-
-        <div class="hero__cta">
-          <a class="btn btn--solid" href="#work">
-            <span>See selected work</span>
-            <svg class="ico"><use href="#i-arrow"/></svg>
-          </a>
-          <a class="btn btn--ghost" href="assets/Keenan-Adityo-CV.pdf" download>
-            <svg class="ico"><use href="#i-download"/></svg>
-            <span>Download CV</span>
-          </a>
-          <button class="icon-btn" data-copy="keenanadityo167@gmail.com" data-copy-label="Copy email" aria-label="Copy email address">
-            <svg class="ico"><use href="#i-copy"/></svg>
-          </button>
-        </div>
-
-        <dl class="hero__meta">
-          <div>
-            <dt>Local time</dt>
-            <dd id="localTime">—</dd>
-          </div>
-          <div>
-            <dt>Focus</dt>
-            <dd>iOS &amp; cross-platform</dd>
-          </div>
-          <div>
-            <dt>Education</dt>
-            <dd>B.Eng Informatics</dd>
-          </div>
-        </dl>
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="brand" href="#top" aria-label="Keenan Adityo, home"><img src="assets/favicon.svg" width="60" height="34" alt=""></a>
+      <nav class="nav" id="navigation" aria-label="Main navigation">
+        <a href="#top" aria-current="location">Home</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#profile">About</a>
+      </nav>
+      <div class="header__actions">
+        <a class="button button--dark" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <button class="menu-button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation" hidden><span></span><span></span></button>
       </div>
+    </div>
+  </header>
 
-      <div class="hero__visual" id="heroVisual" aria-hidden="true">
-        <div class="stage" data-tilt data-tilt-strength="6">
-          <div class="stage__halo"></div>
-
-          <!-- rotating badge -->
-          <div class="badge" aria-hidden="true">
-            <svg viewBox="0 0 120 120">
-              <defs><path id="badgePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
-              <text><textPath href="#badgePath" startOffset="0">OPEN TO WORK · SOFTWARE ENGINEER · OPEN TO WORK ·</textPath></text>
-            </svg>
-            <svg class="badge__star"><use href="#i-sparkle"/></svg>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <div class="intro">
+          <p class="status micro">Available for work</p>
+          <h1 id="name">Keenan Adityo<span class="dot">.</span></h1>
+          <p class="role">Software Engineer</p>
+          <p class="lead">I build accessible apps with Swift and Flutter. <span>I shipped iOS features as an intern at <a href="#experience">Traveloka</a>.</span></p>
+          <div class="actions">
+            <a class="button button--dark" href="#work">View work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="button" href="assets/Keenan-Adityo-CV.pdf" download>Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
           </div>
-
-          <!-- phone -->
-          <div class="phone" data-depth="18">
-            <div class="phone__frame">
-              <div class="phone__notch"></div>
-              <div class="phone__screen">
-                <div class="p-status"><span>9:41</span><span class="p-status__icons"><i></i><i></i><i></i></span></div>
-
-                <div class="p-app">
-                  <div class="p-app__bar">
-                    <span class="p-app__logo">dn</span>
-                    <div>
-                      <strong>Dompet Netra</strong>
-                      <small>Scan a banknote</small>
-                    </div>
-                    <span class="p-app__pill">VoiceOver</span>
-                  </div>
-
-                  <div class="viewfinder">
-                    <div class="note">
-                      <span class="note__bank">BANK INDONESIA</span>
-                      <span class="note__val">Rp 50.000</span>
-                      <span class="note__sub">LIMA PULUH RIBU RUPIAH</span>
-                    </div>
-                    <div class="viewfinder__scan"></div>
-                    <div class="vf-corner vf-corner--tl"></div>
-                    <div class="vf-corner vf-corner--tr"></div>
-                    <div class="vf-corner vf-corner--bl"></div>
-                    <div class="vf-corner vf-corner--br"></div>
-                    <div class="viewfinder__hint">Hold steady…</div>
-                  </div>
-
-                  <div class="p-result">
-                    <span class="p-result__dot"></span>
-                    <span class="p-result__text">Rp 50.000 detected</span>
-                    <span class="p-result__wave"><i></i><i></i><i></i><i></i><i></i></span>
-                  </div>
-
-                  <div class="p-actions"><span></span><span class="p-actions__main"></span><span></span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- floating cards -->
-          <div class="float float--a" data-depth="34">
-            <span class="float__label">Architecture</span>
-            <strong>MVVM</strong>
-            <small>testable · scalable</small>
-            <div class="float__bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:82%"></i><i style="--h:66%"></i><i style="--h:94%"></i></div>
-          </div>
-
-          <div class="float float--b" data-depth="46">
-            <span class="float__label">Release quality</span>
-            <div class="float__num"><strong data-count="21">0</strong><span>bugs fixed</span></div>
-            <small>+22 UI test cases shipped</small>
-          </div>
-
-          <div class="float float--c" data-depth="26">
-            <span class="float__label">Now learning</span>
-            <strong>Backend &amp; AI agents</strong>
+          <div class="info">
+            <a href="https://github.com/Keenan-Adityo" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/keenanadityo/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <a href="mailto:keenanadityo167@gmail.com" aria-label="Email Keenan"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+            <span class="location"><svg class="icon" aria-hidden="true"><use href="#location"/></svg>Purwokerto, Indonesia</span>
           </div>
         </div>
       </div>
-    </div>
+      <figure class="landscape">
+        <img src="assets/slamet.webp" srcset="assets/slamet-small.webp 1296w, assets/slamet.webp 2304w" sizes="(max-width: 700px) 138vw, 72vw" alt="A vermilion sun rising behind the forested slopes of Mount Slamet" width="2304" height="1440" fetchpriority="high">
+        <figcaption class="micro"><svg class="icon" aria-hidden="true"><use href="#mountain"/></svg> Mt. Slamet <span>/</span> Central Java</figcaption>
+      </figure>
+    </section>
 
-    <a class="scroll-cue" href="#profile" aria-label="Scroll to profile">
-      <span>Scroll</span>
-      <svg class="ico"><use href="#i-down"/></svg>
-    </a>
-  </section>
-
-  <!-- ============ MARQUEE ============ -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track" data-marquee>
-      <span>SwiftUI</span><i>✦</i><span>Flutter</span><i>✦</i><span>Clean Architecture</span><i>✦</i><span>MVVM</span><i>✦</i><span>Accessibility</span><i>✦</i><span>Swift</span><i>✦</i><span>TDD</span><i>✦</i><span>BLoC</span><i>✦</i><span>Backend</span><i>✦</i>
-    </div>
-  </div>
-
-  <!-- ============ PROFILE ============ -->
-  <section class="section profile" id="profile">
-    <div class="shell">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">01</span>
-        <h2 class="sec-title">Profile</h2>
-        <span class="sec-line"></span>
-        <span class="sec-note">The short version</span>
+    <section id="work" class="wrap section work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <a class="text-link" href="https://github.com/Keenan-Adityo?tab=repositories" target="_blank" rel="noopener">More on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
-
-      <div class="profile__grid">
-        <div class="profile__aside" data-reveal>
-          <div class="portrait" aria-hidden="true">
-            <div class="portrait__ring"></div>
-            <div class="portrait__mono">KA</div>
-            <span class="portrait__tag">Purwokerto<br/>Indonesia</span>
+      <div class="projects">
+        <details class="project">
+          <summary>
+            <span class="project__art"><img src="assets/dompet-netra.webp" alt="" width="960" height="780"></span>
+            <span class="project__name">Dompet Netra<svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></span>
+            <span class="project__subtitle">Rupiah reader for blind and low-vision users</span>
+            <span class="project__tech micro">iOS / SwiftUI / Core ML</span>
+          </summary>
+          <div class="project__details">
+            <p>Dompet Netra lets someone point an iPhone at a rupiah banknote and hear its value. The app also tracks daily spending.</p>
+            <h3>Reading the note</h3>
+            <p>I combined a Core ML model with text recognition in Apple’s Vision framework to identify denominations in real time. The app confirms a reading with speech and haptic feedback.</p>
+            <h3>Working with VoiceOver</h3>
+            <p>Custom gestures can interfere with the controls people already use. I built the SwiftUI interface around VoiceOver’s Magic Tap and a custom rotor so users can navigate without learning a separate gesture system.</p>
           </div>
-          <p class="profile__quote">“Ship it clean, make it feel right, and leave the next dev something readable.”</p>
-        </div>
-
-        <div class="profile__body">
-          <p class="statement" data-reveal-words>
-            I turn complex UI/UX into <em>pixel-perfect</em> interfaces — then make them fast, testable and genuinely <em>accessible</em> to everyone who uses them.
-          </p>
-
-          <div class="profile__text">
-            <p data-reveal>
-              I'm a software engineer with a B.Eng in Informatics from Universitas Jenderal Soedirman
-              (GPA 3.79 / 4.00). My work sits mostly on iOS: Swift, SwiftUI and Objective-C at scale during
-              an internship on Traveloka's Transport team, where I shipped features and cut down defects.
-            </p>
-            <p data-reveal>
-              When reach matters more than platform purity, I reach for Flutter — Clean Architecture, BLoC,
-              and enough test coverage to sleep at night. Lately I'm going deeper on backend engineering and
-              on folding AI agents into a day-to-day engineering workflow.
-            </p>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="project__art"><img src="assets/ditonton.webp" alt="" width="960" height="780"></span>
+            <span class="project__name">Ditonton<svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></span>
+            <span class="project__subtitle">Movie and TV discovery on iOS and Android</span>
+            <span class="project__tech micro">Flutter / Dart / BLoC</span>
+          </summary>
+          <div class="project__details">
+            <p>Ditonton brings movies and TV series into one searchable catalogue. I built it in Flutter using data from The Movie Database (TMDB).</p>
+            <h3>Managing state</h3>
+            <p>I separated the catalogue into feature modules and used BLoC to handle data streams. Screens can respond to loading, search results and errors independently of the API code.</p>
+            <h3>Testing changes</h3>
+            <p>I used test-driven development and set up Codemagic to run the tests and automate deployment.</p>
+            <a class="text-link" href="https://github.com/Keenan-Adityo/ditonton_dicoding" target="_blank" rel="noopener">View source on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
-
-          <ul class="stats" data-reveal>
-            <li><span class="stats__num"><span data-count="3.79" data-decimals="2">0</span></span><span class="stats__label">GPA / 4.00</span></li>
-            <li><span class="stats__num"><span data-count="2">0</span></span><span class="stats__label">Industry roles</span></li>
-            <li><span class="stats__num"><span data-count="3">0</span></span><span class="stats__label">Apps built</span></li>
-            <li><span class="stats__num"><span data-count="21">0</span></span><span class="stats__label">Bugs resolved</span></li>
-          </ul>
-
-          <div class="profile__tags" data-reveal>
-            <span class="tag">Native iOS</span>
-            <span class="tag">Cross-platform</span>
-            <span class="tag">Accessibility</span>
-            <span class="tag">Clean code</span>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="project__art"><img src="assets/smartfarma.webp" alt="" width="960" height="780"></span>
+            <span class="project__name">SmartFarma<svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></span>
+            <span class="project__subtitle">A consultation assistant for pharmacists</span>
+            <span class="project__tech micro">Flutter / Clean Architecture</span>
+          </summary>
+          <div class="project__details">
+            <p>SmartFarma gives pharmacists a chat interface for looking up medication options. A pharmacist describes a case and reviews the bot’s suggestions.</p>
+            <h3>Building the conversation</h3>
+            <p>I built the responsive chat interface in Flutter and Dart so the case and the reply stay together on different screen sizes.</p>
+            <h3>Separating responsibilities</h3>
+            <p>I used Clean Architecture to keep the chat widgets separate from the consultation logic and data layer. That lets me change how a message appears without changing how the app processes a case.</p>
           </div>
-        </div>
+        </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section experience" id="experience">
-    <div class="shell">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">02</span>
-        <h2 class="sec-title">Experience</h2>
-        <span class="sec-line"></span>
-        <span class="sec-note">Where I've built</span>
-      </div>
-
-      <div class="timeline" id="timeline">
-        <span class="timeline__line"><span class="timeline__fill" id="timelineFill"></span></span>
-
-        <article class="xp" data-reveal>
-          <div class="xp__dot" aria-hidden="true"></div>
-          <div class="xp__meta">
-            <span class="xp__date"><time datetime="2024-02">Feb 2024</time> — <time datetime="2024-06">Jun 2024</time></span>
-            <span class="xp__kind">Internship</span>
+    <section class="wrap section split" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <article class="position">
+          <div class="position__header">
+            <h3>Traveloka</h3>
+            <p class="micro"><time datetime="2024-02">Feb 2024</time> – <time datetime="2024-06">Jun 2024</time></p>
           </div>
-          <div class="xp__main">
-            <h3 class="xp__title">Mobile Engineer Intern <em>(iOS)</em></h3>
-            <p class="xp__company">Traveloka <span>· Transport</span></p>
-            <p class="xp__desc">Southeast Asia's leading travel and lifestyle platform.</p>
-            <ul class="xp__list">
-              <li>Engineered and shipped scalable features for the Transport module in Swift, SwiftUI and Objective-C, translating complex UI/UX into pixel-perfect responsive interfaces.</li>
-              <li>Significantly improved application stability — resolving <strong>21 bugs</strong> and writing <strong>22 UI test cases</strong> for high-quality release standards.</li>
-              <li>Architected components on the MVVM pattern, improving maintainability, testability and long-term scalability.</li>
-              <li>Managed and distributed Ad Hoc builds to streamline internal QA and deployment workflows.</li>
-            </ul>
-            <ul class="chips">
-              <li>Swift</li><li>SwiftUI</li><li>Objective-C</li><li>MVVM</li><li>UI Testing</li>
-            </ul>
-          </div>
+          <p class="position__title">Mobile Engineer Intern, iOS</p>
+          <p>I shipped features for the Transport team in Swift, SwiftUI and Objective-C. I fixed <strong>21 bugs</strong>, wrote <strong>22 UI test cases</strong> and distributed internal builds for QA.</p>
+          <p>I used MVVM to separate the interface from its logic, making components easier to test.</p>
         </article>
-
-        <article class="xp" data-reveal>
-          <div class="xp__dot" aria-hidden="true"></div>
-          <div class="xp__meta">
-            <span class="xp__date"><time datetime="2023-08">Aug 2023</time> — <time datetime="2023-12">Dec 2023</time></span>
-            <span class="xp__kind">Contract</span>
+        <article class="position">
+          <div class="position__header">
+            <h3>ADS Digital Partner</h3>
+            <p class="micro"><time datetime="2023-08">Aug 2023</time> – <time datetime="2023-12">Dec 2023</time></p>
           </div>
-          <div class="xp__main">
-            <h3 class="xp__title">Frontend Developer <em>(AllLinker Team)</em></h3>
-            <p class="xp__company">ADS Digital Partner <span>· IT consulting</span></p>
-            <p class="xp__desc">An IT consulting and digital transformation firm specialising in SaaS products and startup incubation.</p>
-            <ul class="xp__list">
-              <li>Built a comprehensive marketplace integration application from the ground up — React for dynamic front-end interactions, Laravel for a robust back-end architecture.</li>
-              <li>Translated complex UI/UX into highly responsive, pixel-perfect web interfaces with React.js and Chakra UI.</li>
-              <li>Enforced Clean Code principles and industry best practices across the development lifecycle.</li>
-            </ul>
-            <ul class="chips">
-              <li>React</li><li>Chakra UI</li><li>Laravel</li><li>Clean Code</li>
-            </ul>
-          </div>
+          <p class="position__title">Frontend Developer, AllLinker · Contract</p>
+          <p>I worked on a marketplace integration app from its first build. I turned designs into responsive screens with React and Chakra UI and connected them to a Laravel backend.</p>
         </article>
       </div>
+    </section>
+
+    <section class="wrap section split" id="profile" aria-labelledby="profile-title">
+      <div>
+        <h2 id="profile-title">About me</h2>
+        <a class="text-link" href="assets/Keenan-Adityo-CV.pdf" download>Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+      </div>
+      <div>
+        <p class="bio">I’m Sad Keenanda Adityo, a software engineer based in Purwokerto, Indonesia. I go by Keenan.</p>
+        <p>I like working on the details that make an app easier to use, like how a banknote reader confirms a scan when someone can’t see the screen. I build native iOS apps in Swift and cross-platform apps in Flutter. Lately I’ve been exploring backend engineering and AI-assisted development.</p>
+        <div class="about-block" id="toolkit">
+          <h3>Toolkit</h3>
+          <dl class="tools">
+            <dt>Mobile</dt><dd>Swift, SwiftUI, Objective-C, Dart, Flutter, Firebase</dd>
+            <dt>Web &amp; languages</dt><dd>React, Next.js, TypeScript, JavaScript, Laravel, Python, Java, C++</dd>
+            <dt>Engineering</dt><dd>Accessibility, MVVM, BLoC, Clean Architecture, TDD, CI/CD</dd>
+            <dt>Tools</dt><dd>GitHub, Postman, Figma, Codemagic</dd>
+          </dl>
+        </div>
+        <div class="about-block" id="education">
+          <h3>Education</h3>
+          <div class="position__header">
+            <strong>Universitas Jenderal Soedirman</strong>
+            <span class="micro">Aug 2021 – Jun 2026</span>
+          </div>
+          <p>B.Eng in Informatics · GPA 3.79 / 4.00</p>
+          <p>I was a lab assistant for Data Structures and Algorithms and served on the MEDKOMINFO team at BEM Unsoed.</p>
+        </div>
+        <div class="about-block">
+          <h3>Recognition</h3>
+          <p>Finalist, TechnoFair 11.0 · Competitive Programming, 2024</p>
+          <p>Finalist, National Science Olympiad (KSN) · Informatics, 2020</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section">
+        <p class="status micro">Open to roles and collaborations</p>
+        <h2 id="contact-title">Get in touch<span class="dot">.</span></h2>
+        <div class="contact__email">
+          <a href="mailto:keenanadityo167@gmail.com">keenanadityo167@gmail.com</a>
+          <button class="copy" aria-label="Copy email address" title="Copy email address" hidden><svg aria-hidden="true" class="icon"><use href="#copy"/></svg></button>
+          <span class="feedback" role="status"></span>
+        </div>
+        <div class="contact__links">
+          <a class="text-link" href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="https://www.linkedin.com/in/keenanadityo/" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="tel:+6281216010576">+62 812 1601 0576 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Sad Keenanda Adityo</span>
+      <span>Purwokerto · <span id="clock">WIB</span></span>
+      <a href="#top" class="text-link">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
     </div>
-  </section>
+  </footer>
 
-  <!-- ============ WORK ============ -->
-  <section class="section work" id="work">
-    <div class="shell">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">03</span>
-        <h2 class="sec-title">Selected Work</h2>
-        <span class="sec-line"></span>
-        <span class="sec-note">Three projects, three constraints</span>
-      </div>
-
-      <!-- Project 01 -->
-      <article class="project" data-reveal>
-        <div class="project__visual project__visual--netra" data-tilt data-tilt-strength="4" aria-hidden="true">
-          <div class="pv-glow"></div>
-          <div class="mini-app mini-app--netra">
-            <div class="mini-app__bar">
-              <span class="mini-app__dot"></span>
-              <strong>Dompet Netra</strong>
-              <span class="mini-app__badge">iOS</span>
-            </div>
-            <div class="mini-scan">
-              <div class="mini-note"><span>BI</span><strong>Rp 50.000</strong><small>Lima puluh ribu rupiah</small></div>
-              <div class="mini-scan__line"></div>
-              <span class="mini-scan__corner mini-scan__corner--tl"></span>
-              <span class="mini-scan__corner mini-scan__corner--br"></span>
-            </div>
-            <div class="mini-result">
-              <span class="mini-result__check"><svg class="ico"><use href="#i-check"/></svg></span>
-              <span>Rp 50.000 · spoken aloud</span>
-            </div>
-            <div class="mini-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
-          <div class="pv-chip pv-chip--a">VoiceOver</div>
-          <div class="pv-chip pv-chip--b">Core ML + Vision</div>
-        </div>
-
-        <div class="project__copy">
-          <div class="project__top">
-            <span class="project__index">01</span>
-            <span class="project__kicker">iOS · Accessibility</span>
-          </div>
-          <h3 class="project__title">Dompet Netra</h3>
-          <p class="project__lede">Independent money handling for people who can't see the notes.</p>
-          <p class="project__body">
-            A native iOS app built with SwiftUI and Apple's Vision framework that helps visually impaired
-            users in Indonesia identify Rupiah banknotes through real-time OCR with auditory and haptic
-            feedback — while doubling as a daily financial tracker.
-          </p>
-          <ul class="project__list">
-            <li>Responsive, accessible UI in SwiftUI, structured with MVVM.</li>
-            <li>Hybrid recognition pipeline combining Core ML and OCR.</li>
-            <li>VoiceOver support, haptics, Magic Tap and a Custom Accessibility Rotor to avoid system gesture conflicts.</li>
-          </ul>
-          <div class="project__foot">
-            <ul class="chips"><li>SwiftUI</li><li>Vision</li><li>Core ML</li><li>MVVM</li></ul>
-            <a class="link-arrow" href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener">More on GitHub <svg class="ico"><use href="#i-arrow"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 02 -->
-      <article class="project project--reverse" data-reveal>
-        <div class="project__visual project__visual--ditonton" data-tilt data-tilt-strength="4" aria-hidden="true">
-          <div class="pv-glow"></div>
-          <div class="mini-app mini-app--movies">
-            <div class="movies__search"><span></span><em>Search movies, TV…</em></div>
-            <div class="movies__poster movies__poster--main">
-              <span class="movies__tag">Now playing</span>
-              <span class="movies__title">The<br/>Quiet<br/>Orbit</span>
-              <span class="movies__play"></span>
-            </div>
-            <div class="movies__row">
-              <div class="movies__thumb movies__thumb--1"></div>
-              <div class="movies__thumb movies__thumb--2"></div>
-              <div class="movies__thumb movies__thumb--3"></div>
-            </div>
-            <div class="movies__tabbar"><i></i><i class="is-active"></i><i></i></div>
-          </div>
-          <div class="pv-chip pv-chip--a">BLoC</div>
-          <div class="pv-chip pv-chip--b">TDD · Codemagic</div>
-        </div>
-
-        <div class="project__copy">
-          <div class="project__top">
-            <span class="project__index">02</span>
-            <span class="project__kicker">Flutter · Architecture</span>
-          </div>
-          <h3 class="project__title">Ditonton</h3>
-          <p class="project__lede">A movie and TV catalogue that stayed clean as it grew.</p>
-          <p class="project__body">
-            A cross-platform mobile app built with Flutter to search and browse films and series through
-            the TMDB API — a deliberate exercise in structure: modular features, predictable state, and
-            tests that actually run in CI.
-          </p>
-          <ul class="project__list">
-            <li>Clean Architecture with modularisation for scalability and maintainability.</li>
-            <li>Complex application state and data streams handled with the BLoC pattern.</li>
-            <li>Test-Driven Development, with automated testing and deployment via Codemagic CI/CD.</li>
-          </ul>
-          <div class="project__foot">
-            <ul class="chips"><li>Flutter</li><li>Dart</li><li>BLoC</li><li>TDD</li><li>CI/CD</li></ul>
-            <a class="link-arrow" href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener">More on GitHub <svg class="ico"><use href="#i-arrow"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 03 -->
-      <article class="project" data-reveal>
-        <div class="project__visual project__visual--farma" data-tilt data-tilt-strength="4" aria-hidden="true">
-          <div class="pv-glow"></div>
-          <div class="mini-app mini-app--chat">
-            <div class="chat__head"><span class="chat__avatar">sf</span><div><strong>SmartFarma Bot</strong><small>online</small></div></div>
-            <div class="chat__body">
-              <div class="bubble bubble--them">Hi, I have a headache and a mild fever. What should I take?</div>
-              <div class="bubble bubble--them bubble--typing"><i></i><i></i><i></i></div>
-              <div class="bubble bubble--me">Paracetamol 500 mg, every 6–8 hours after food. Rest and fluids.</div>
-              <div class="chat__card"><span class="chat__card-ico"></span><div><strong>Paracetamol 500 mg</strong><small>Pharmacist-reviewed · 3× daily</small></div></div>
-            </div>
-          </div>
-          <div class="pv-chip pv-chip--a">Flutter</div>
-          <div class="pv-chip pv-chip--b">Clean Architecture</div>
-        </div>
-
-        <div class="project__copy">
-          <div class="project__top">
-            <span class="project__index">03</span>
-            <span class="project__kicker">Flutter · Health</span>
-          </div>
-          <h3 class="project__title">SmartFarma</h3>
-          <p class="project__lede">A consultation bot that helps pharmacists answer faster.</p>
-          <p class="project__body">
-            Pharmacists message the bot with a disease case; it replies with the medication that fits.
-            Built end-to-end in Flutter and Dart, with a codebase structured to keep growing without
-            turning into a tangle.
-          </p>
-          <ul class="project__list">
-            <li>Responsive, cross-platform interface in Flutter and Dart.</li>
-            <li>Strict Clean Architecture for a scalable, maintainable codebase.</li>
-          </ul>
-          <div class="project__foot">
-            <ul class="chips"><li>Flutter</li><li>Dart</li><li>Clean Architecture</li></ul>
-            <a class="link-arrow" href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener">More on GitHub <svg class="ico"><use href="#i-arrow"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Achievements -->
-      <div class="awards" data-reveal>
-        <div class="award">
-          <span class="award__badge"><svg class="ico"><use href="#i-sparkle"/></svg></span>
-          <div>
-            <h4>Finalist — TechnoFair 11.0</h4>
-            <p>Competitive Programming · 2024</p>
-          </div>
-        </div>
-        <div class="award">
-          <span class="award__badge"><svg class="ico"><use href="#i-sparkle"/></svg></span>
-          <div>
-            <h4>Finalist — National Science Olympiad</h4>
-            <p>Informatics (KSN) · 2020</p>
-          </div>
-        </div>
-      </div>
+  <dialog class="case" aria-labelledby="case-title">
+    <button class="case__close" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="case__visual"></div>
+    <div class="case__body">
+      <h2 id="case-title"></h2>
+      <div class="case__content"></div>
     </div>
-  </section>
-
-  <!-- ============ TOOLKIT ============ -->
-  <section class="section toolkit" id="toolkit">
-    <div class="shell">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">04</span>
-        <h2 class="sec-title">Toolkit</h2>
-        <span class="sec-line"></span>
-        <span class="sec-note">What I reach for</span>
-      </div>
-
-      <div class="skills">
-        <div class="skill-group" data-reveal>
-          <div class="skill-group__head"><span>01</span><h3>Languages</h3></div>
-          <ul class="skill-list">
-            <li>Swift</li><li>Dart</li><li>Objective-C</li><li>TypeScript</li><li>Python</li><li>Java</li><li>JavaScript</li><li>C++</li>
-          </ul>
-        </div>
-        <div class="skill-group" data-reveal data-delay="80">
-          <div class="skill-group__head"><span>02</span><h3>Frameworks &amp; tools</h3></div>
-          <ul class="skill-list">
-            <li>SwiftUI</li><li>Flutter</li><li>Firebase</li><li>Next.js</li><li>React</li><li>Laravel</li><li>GitHub</li><li>Postman</li><li>Figma</li>
-          </ul>
-        </div>
-        <div class="skill-group" data-reveal data-delay="160">
-          <div class="skill-group__head"><span>03</span><h3>Practices</h3></div>
-          <ul class="skill-list">
-            <li>Clean Architecture</li><li>MVVM</li><li>BLoC</li><li>TDD</li><li>CI/CD</li><li>Accessibility</li><li>AI-assisted development</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skills-marquee" aria-hidden="true">
-        <div class="skills-marquee__track" data-marquee>
-          <span>SWIFT</span><span>SWIFTUI</span><span>FLUTTER</span><span>DART</span><span>OBJECTIVE-C</span><span>VISION</span><span>CORE ML</span><span>MVVM</span><span>BLoC</span><span>CLEAN CODE</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ EDUCATION ============ -->
-  <section class="section education" id="education">
-    <div class="shell">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">05</span>
-        <h2 class="sec-title">Education</h2>
-        <span class="sec-line"></span>
-        <span class="sec-note">Foundations</span>
-      </div>
-
-      <div class="edu" data-reveal>
-        <div class="edu__left">
-          <span class="edu__date">Aug 2021 — Jun 2026</span>
-          <span class="edu__gpa"><strong data-count="3.79" data-decimals="2">0</strong><span>GPA / 4.00</span></span>
-        </div>
-        <div class="edu__right">
-          <h3>Universitas Jenderal Soedirman</h3>
-          <p class="edu__degree">B.Eng in Informatics</p>
-          <p class="edu__note">Alongside coursework, I've served as staff of MEDKOMINFO BEM Unsoed and as a lab assistant for both Data Structures and Algorithms.</p>
-          <ul class="chips">
-            <li>Data Structures Lab Assistant</li>
-            <li>Algorithm Lab Assistant</li>
-            <li>MEDKOMINFO BEM Unsoed</li>
-          </ul>
-        </div>
-        <span class="edu__glyph" aria-hidden="true">’26</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="contact" id="contact">
-    <div class="contact__bg" aria-hidden="true"><div class="aurora aurora--4"></div></div>
-    <div class="shell">
-      <div class="contact__inner">
-        <span class="contact__kicker" data-reveal><span class="pulse"><i></i></span> Open to roles &amp; collaborations</span>
-        <h2 class="contact__title" data-reveal>
-          Let's build something<br/><em>worth shipping.</em>
-        </h2>
-        <p class="contact__sub" data-reveal>
-          Have a product, a team, or a tricky interface problem? I'd love to hear about it.
-        </p>
-
-        <div class="contact__actions" data-reveal>
-          <a class="mail-link" href="mailto:keenanadityo167@gmail.com">
-            <span>keenanadityo167@gmail.com</span>
-            <svg class="ico"><use href="#i-arrow"/></svg>
-          </a>
-          <button class="btn btn--ghost" data-copy="keenanadityo167@gmail.com" data-copy-label="Copy email">
-            <svg class="ico"><use href="#i-copy"/></svg><span>Copy</span>
-          </button>
-        </div>
-
-        <ul class="socials" data-reveal>
-          <li><a href="https://github.com/Keenan-Adityo" target="_blank" rel="noopener"><svg class="ico"><use href="#i-github"/></svg><span>GitHub</span><em>Keenan-Adityo</em></a></li>
-          <li><a href="https://www.linkedin.com/in/keenanadityo/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-linkedin"/></svg><span>LinkedIn</span><em>in/keenanadityo</em></a></li>
-          <li><a href="tel:+6281216010576"><svg class="ico"><use href="#i-phone"/></svg><span>Phone</span><em>+62 812 1601 0576</em></a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="contact__giant" aria-hidden="true"><span>KEENAN</span></div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="shell footer__inner">
-    <div class="footer__left">
-      <p>Designed &amp; built by <strong>Sad Keenanda Adityo</strong></p>
-      <p class="footer__sub">Swift · Flutter · a little too much attention to detail</p>
-    </div>
-    <div class="footer__right">
-      <p id="footTime">Purwokerto · —</p>
-      <p>© <span id="year">2026</span> All rights reserved</p>
-    </div>
-    <a class="to-top" href="#top" aria-label="Back to top"><svg class="ico"><use href="#i-down"/></svg></a>
-  </div>
-</footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script src="js/main.js"></script>
+  </dialog>
 </body>
 </html>
