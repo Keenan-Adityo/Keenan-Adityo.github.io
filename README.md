@@ -1,6 +1,6 @@
 # Keenan Adityo — Portfolio
 
-A single-page portfolio for Sad Keenanda Adityo, an iOS and Flutter engineer in Purwokerto, Indonesia.
+A single-page portfolio for Sad Keenanda Adityo, a software engineer based in Jakarta, Indonesia. It covers mobile development at CKL Cargo, past work at Traveloka and ADS Digital Partner, and selected mobile and full-stack web projects.
 
 ![Desktop portfolio preview](assets/preview-desktop.jpg)
 

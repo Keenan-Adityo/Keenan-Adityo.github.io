@@ -181,11 +181,11 @@ h1 {
   line-height: 1.57;
   text-wrap: pretty;
 }
-.lead a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: #afafa7; text-underline-offset: 4px; }
+.status a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: #afafa7; text-underline-offset: 4px; }
 @media (min-width: 981px) {
   .lead span { display: block; }
 }
-.lead a:hover { text-decoration-color: var(--accent); }
+.status a:hover { text-decoration-color: var(--accent); }
 .actions, .info, .location { display: flex; align-items: center; }
 .actions { margin-top: clamp(26px, 2.4vw, 40px); gap: 14px; }
 .info { gap: 6px; margin: clamp(23px, 2.25vw, 36px) 0 0 -10px; }
@@ -232,16 +232,22 @@ h1 {
 .work { padding-top: clamp(48px, 4vw, 72px); }
 .section-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(26px, 2.35vw, 36px); }
 h2 { font-size: clamp(2.25rem, 3.5vw, 3.5rem); }
-h3, .project__name { font-size: clamp(1.5rem, 2vw, 1.9rem); letter-spacing: -.045em; }
-.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 1.85vw, 32px); align-items: start; }
+h3 { font-size: clamp(1.5rem, 2vw, 1.9rem); letter-spacing: -.045em; }
+.projects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 42px clamp(18px, 1.7vw, 28px); align-items: start; }
 .project summary { list-style: none; cursor: pointer; border-radius: 14px; }
 .project summary::-webkit-details-marker { display: none; }
 .project__art { display: block; overflow: hidden; border-radius: 14px; background: #e0e0d9; }
 .project__art img { width: 100%; transition: transform .5s cubic-bezier(.2,.65,.25,1); }
 .project summary:hover img { transform: scale(1.038); }
-.project__name { display: flex; align-items: center; justify-content: space-between; margin: 24px 0 10px; }
+.project__name { font-size: clamp(1.4rem, 1.82vw, 1.8rem); display: flex; align-items: center; justify-content: space-between; margin: 24px 0 10px; }
 .project__name .icon { width: 22px; height: 22px; }
-.project__subtitle { color: var(--text); display: block; text-wrap: pretty; }
+.project__subtitle { color: var(--text); display: block; text-wrap: balance; }
+@media (min-width: 701px) {
+  .project__subtitle { min-height: 2lh; }
+}
+@media (min-width: 701px) and (max-width: 1080px) {
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .project__tech { display: block; word-spacing: .2em; color: var(--muted); font-size: .675rem; margin-top: 16px; }
 .project__details { margin-top: 24px; }
 .project__details p, .split p:not(.micro, .position__title, .bio), .tools { color: var(--text); font-size: 1.055rem; line-height: 1.73; text-wrap: pretty; }
@@ -270,6 +276,7 @@ html:has(.case[open]) { overflow: hidden; }
 }
 .case__visual { position: relative; }
 .case__visual img { position: absolute; height: 100%; width: 100%; object-fit: cover; }
+.case__visual .dashboard { object-position: 12% center; }
 .case h2 { font-size: 2.5rem; margin-bottom: 16px; }
 
 /* Resume */

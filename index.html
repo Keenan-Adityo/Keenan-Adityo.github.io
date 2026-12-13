@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Keenan Adityo — Software Engineer · iOS &amp; Flutter</title>
-  <meta name="description" content="Sad Keenanda Adityo, a software engineer in Purwokerto, Indonesia. Explore my work in accessible iOS and Flutter apps, including Dompet Netra and my time at Traveloka.">
+  <title>Keenan Adityo — Software Engineer · Mobile &amp; Full-Stack Web</title>
+  <meta name="description" content="Sad Keenanda Adityo, a software engineer based in Jakarta, Indonesia. Mobile Developer at CKL Cargo, formerly an iOS intern at Traveloka. Explore my Swift, Flutter, React and Go projects.">
   <meta name="author" content="Sad Keenanda Adityo">
   <meta name="theme-color" content="#f9f8f3">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Keenan Adityo — Software Engineer">
-  <meta property="og:description" content="I build accessible mobile apps with Swift and Flutter in Purwokerto, Indonesia.">
+  <meta property="og:description" content="Mobile Developer at CKL Cargo in Jakarta. I build mobile apps with Swift and Flutter and web applications with React and Go.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
@@ -50,10 +50,10 @@
     <section class="hero" aria-labelledby="name">
       <div class="wrap">
         <div class="intro">
-          <p class="status micro">Available for work</p>
+          <p class="status micro"><span>Mobile Developer at <a href="#experience">CKL Cargo</a></span></p>
           <h1 id="name">Keenan Adityo<span class="dot">.</span></h1>
           <p class="role">Software Engineer</p>
-          <p class="lead">I build accessible apps with Swift and Flutter. <span>I shipped iOS features as an intern at <a href="#experience">Traveloka</a>.</span></p>
+          <p class="lead">I build accessible apps with Swift and Flutter. <span>On the web, I work with React and Go.</span></p>
           <div class="actions">
             <a class="button button--dark" href="#work">View work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <a class="button" href="assets/Keenan-Adityo-CV.pdf" download>Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
@@ -62,7 +62,7 @@
             <a href="https://github.com/Keenan-Adityo" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
             <a href="https://www.linkedin.com/in/keenanadityo/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
             <a href="mailto:keenanadityo167@gmail.com" aria-label="Email Keenan"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
-            <span class="location"><svg class="icon" aria-hidden="true"><use href="#location"/></svg>Purwokerto, Indonesia</span>
+            <span class="location"><svg class="icon" aria-hidden="true"><use href="#location"/></svg>Jakarta, Indonesia</span>
           </div>
         </div>
       </div>
@@ -91,6 +91,21 @@
             <p>I combined a Core ML model with text recognition in Apple’s Vision framework to identify denominations in real time. The app confirms a reading with speech and haptic feedback.</p>
             <h3>Working with VoiceOver</h3>
             <p>Custom gestures can interfere with the controls people already use. I built the SwiftUI interface around VoiceOver’s Magic Tap and a custom rotor so users can navigate without learning a separate gesture system.</p>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="project__art"><img class="dashboard" src="assets/samawa-finance.webp" alt="" width="960" height="780"></span>
+            <span class="project__name">Samawa Finance<svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></span>
+            <span class="project__subtitle">Construction documents and financial records in one place</span>
+            <span class="project__tech micro">React / TypeScript / Go</span>
+          </summary>
+          <div class="project__details">
+            <p>I built Samawa Finance so the team could manage construction documentation and financial records in the same web app.</p>
+            <h3>Two interfaces, one codebase</h3>
+            <p>I built the main app and admin interface with React 18, TypeScript, Vite, Tailwind CSS and React Router. I kept both interfaces and the Go backend in a single repository and used Clean Architecture to separate business rules from the UI and storage code.</p>
+            <h3>Records and files</h3>
+            <p>I built the API with Go and Fiber, stored structured records in SQLite and used MinIO for uploaded documents. I added JWT authentication to control access.</p>
           </div>
         </details>
         <details class="project">
@@ -132,6 +147,15 @@
       <div>
         <article class="position">
           <div class="position__header">
+            <h3>CKL Cargo</h3>
+            <p class="micro"><time datetime="2026-11">Nov 2026</time> – Present</p>
+          </div>
+          <p class="position__title">Mobile Developer</p>
+          <p>I led the iOS SDK upgrade and migrated the app’s dependencies, clearing build bottlenecks while keeping the logistics app running in production.</p>
+          <p>I added checks for rooted and jailbroken devices and refactored the app’s real-time chat to make messaging smoother.</p>
+        </article>
+        <article class="position">
+          <div class="position__header">
             <h3>Traveloka</h3>
             <p class="micro"><time datetime="2024-02">Feb 2024</time> – <time datetime="2024-06">Jun 2024</time></p>
           </div>
@@ -156,13 +180,15 @@
         <a class="text-link" href="assets/Keenan-Adityo-CV.pdf" download>Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
       </div>
       <div>
-        <p class="bio">I’m Sad Keenanda Adityo, a software engineer based in Purwokerto, Indonesia. I go by Keenan.</p>
-        <p>I like working on the details that make an app easier to use, like how a banknote reader confirms a scan when someone can’t see the screen. I build native iOS apps in Swift and cross-platform apps in Flutter. Lately I’ve been exploring backend engineering and AI-assisted development.</p>
+        <p class="bio">I’m Sad Keenanda Adityo, a software engineer based in Jakarta, Indonesia. I go by Keenan.</p>
+        <p>I work on CKL Cargo’s mobile app for freight logistics. Before that, I shipped iOS features on Traveloka’s Transport team. I care about the details that make an app easier to use, like how a banknote reader confirms a scan when someone can’t see the screen. I also use AI agents and AI-assisted editors in my daily work.</p>
         <div class="about-block" id="toolkit">
           <h3>Toolkit</h3>
           <dl class="tools">
             <dt>Mobile</dt><dd>Swift, SwiftUI, Objective-C, Dart, Flutter, Firebase</dd>
-            <dt>Web &amp; languages</dt><dd>React, Next.js, TypeScript, JavaScript, Laravel, Python, Java, C++</dd>
+            <dt>Web</dt><dd>React, TypeScript, JavaScript, Next.js, Vite, React Router, Tailwind CSS, Chakra UI</dd>
+            <dt>Backend &amp; data</dt><dd>Go, Fiber, Laravel, SQLite, MinIO, JWT authentication</dd>
+            <dt>Other languages</dt><dd>Python, Java, C++</dd>
             <dt>Engineering</dt><dd>Accessibility, MVVM, BLoC, Clean Architecture, TDD, CI/CD</dd>
             <dt>Tools</dt><dd>GitHub, Postman, Figma, Codemagic</dd>
           </dl>
@@ -205,7 +231,7 @@
   <footer>
     <div class="wrap footer__inner">
       <span>© <span id="year">2026</span> Sad Keenanda Adityo</span>
-      <span>Purwokerto · <span id="clock">WIB</span></span>
+      <span>Jakarta · <span id="clock">WIB</span></span>
       <a href="#top" class="text-link">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
     </div>
   </footer>
